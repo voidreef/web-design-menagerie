@@ -1,0 +1,1 @@
+{"scripts":{"test":"node scripts/check.js","serve":"python3 -m http.server 4173"},"devDependencies":{}}
